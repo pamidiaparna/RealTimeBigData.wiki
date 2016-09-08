@@ -22,3 +22,7 @@ The text file is taken as input and the file is processed with two transformatio
 2) Applying a ReducebyKey transformation to add up the all Names which are repeated on the outcome received from the map function to know the how often a particular name is used and then we are sorting the result of reducebykey transformation.
 
 3) The sorted result are stored as text file as a final output.
+
+Link to the screenshots:
+
+https://www.dropbox.com/s/jjx6b6my1ak2yfo/lab2image.PNG?dl=0
