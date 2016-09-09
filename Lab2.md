@@ -26,3 +26,7 @@ The text file is taken as input and the file is processed with two transformatio
 Link to the screenshots:
 
 https://www.dropbox.com/s/jjx6b6my1ak2yfo/lab2image.PNG?dl=0
+
+https://www.dropbox.com/s/qdyh6904mbt82vh/ACapture.PNG?dl=0
+
+https://www.dropbox.com/s/y08aejyqmqiz3a8/lab2.PNG?dl=0
