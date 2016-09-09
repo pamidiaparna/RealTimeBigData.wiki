@@ -25,7 +25,10 @@ The text file is taken as input and the file is processed with two transformatio
 
 Link to the screenshots:
 
+The below screenshot contains map reduce diagram that depicts the transformations and action applied before the final result 
 https://www.dropbox.com/s/jjx6b6my1ak2yfo/lab2image.PNG?dl=0
+
+Output Screenshots:
 
 https://www.dropbox.com/s/qdyh6904mbt82vh/ACapture.PNG?dl=0
 
