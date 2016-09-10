@@ -23,6 +23,8 @@ The text file is taken as input and the file is processed with two transformatio
 
 3) The sorted result are stored as text file as a final output.
 
+4) And we are also counting the total number of distinct names available in the input file.
+
 Link to the screenshots:
 
 The below screenshot contains map reduce diagram that depicts the transformations and action applied before the final result 
